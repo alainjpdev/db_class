@@ -1,0 +1,21 @@
+{
+  "name": "neon-frontend-example",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión de Neon Database al frontend para enseñanza",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": ["neon", "database", "frontend", "postgresql", "teaching"],
+  "author": "Profesor",
+  "license": "MIT"
+}
